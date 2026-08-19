@@ -11,3 +11,4 @@ El administrador, por su parte, gestiona únicamente su propio restaurante: desd
 * Juan Manuel Gallo López
 
 ## Enlaces de la Wiki
+* [Entregable](https://github.com/jmgallol/Reservia/wiki/Entregable)
