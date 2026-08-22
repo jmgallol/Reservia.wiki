@@ -177,3 +177,11 @@ Push
 ```
 
 De esta manera, el código que se suba al repositorio mantendrá un formato consistente y cumplirá las reglas de calidad definidas para el proyecto.
+
+## 8. Formato y Estilo de Código
+
+Para mantener la consistencia, legibilidad y facilitar la revisión de código dentro del equipo, se deben seguir las siguientes directrices de estilo:
+
+* **Uso de comillas:** Se deben utilizar estrictamente **comillas simples (`' '`)** para definir cadenas de texto. Las comillas dobles (`" "`) quedan reservadas únicamente para casos donde sea necesario evitar el escape de caracteres dentro de la cadena.
+
+* **Orden de importaciones:** Todas las importaciones de módulos, librerías o componentes deben organizarse en **orden alfabético** al inicio de cada archivo. Se recomienda agrupar primero las dependencias externas (de terceros) y luego las importaciones locales del proyecto, ordenando cada bloque alfabéticamente.
