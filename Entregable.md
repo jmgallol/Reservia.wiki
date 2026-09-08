@@ -23,6 +23,7 @@ La plataforma centraliza en un solo lugar la búsqueda, comparación y reserva d
 
 ## 3. Diagrama de clases
 
-<img width="442" height="704" alt="DiagramaClasesTienda" src="https://github.com/user-attachments/assets/754f8e23-c017-4cfb-aea2-20da1c015db4" />
+<img width="442" height="704" alt="DiagramaClasesTienda" src="https://github.com/user-attachments/assets/8c861ba5-6a41-4ccf-9056-0a249e4b770d" />
+
 
 ## 4. Diagrama de arquitectura
