@@ -27,3 +27,4 @@ La plataforma centraliza en un solo lugar la búsqueda, comparación y reserva d
 
 
 ## 4. Diagrama de arquitectura
+<img width="1127" height="1582" alt="Diagrama_Arquitectura" src="https://github.com/user-attachments/assets/c9f0b4c9-8eb6-447d-9fa2-1eb8235b8855" />
