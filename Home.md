@@ -12,6 +12,6 @@ El administrador, por su parte, gestiona únicamente su propio restaurante: desd
 
 ## Enlaces de la Wiki
 * [Deriverable](https://github.com/jmgallol/Reservia/wiki/Deliverable)
-* [Programming style guide](https://github.com/jmgallol/Reservia/wiki/Programming-style-guide)
+* [Programming style guide(Frontend)](https://github.com/jmgallol/Reservia/wiki/Programming-style-guide-(Frontend))
 * [Programming rules(Frontend)](https://github.com/jmgallol/Reservia/wiki/Programming-rules-(Frontend))
 * [Pantallazos](https://github.com/jmgallol/Reservia/wiki/Pantallazos)
