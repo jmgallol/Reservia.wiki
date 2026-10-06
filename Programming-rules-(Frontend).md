@@ -422,25 +422,27 @@ Use the same order inside the `<script setup>` block whenever the corresponding 
 Do not create empty sections.
 
 ```ts
-// 1. Imports
+// 1. External imports
 
-// 2. Props
+// 2. Internal imports
 
-// 3. Emits
+// 3. Props
 
-// 4. Normal variables
+// 4. Emits
 
-// 5. Reactive variables
+// 5. Normal variables
 
-// 6. Computed
+// 6. Reactive variables
 
-// 7. Selectors
+// 7. Computed
 
-// 8. Watchers
+// 8. Selectors
 
-// 9. Methods
+// 9. Watchers
 
-// 10. Lifecycle hooks
+// 10. Methods
+
+// 11. Lifecycle hooks
 ```
 
 Example:
