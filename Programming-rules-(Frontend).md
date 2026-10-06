@@ -11,7 +11,6 @@ Before writing new code, developers must review the related existing files and f
 - **Single Responsibility Principle (SRP):** Each file, class, or function must have one clear purpose. Responsibilities from different layers must not be mixed.
 - **Reusability (DRY):** Reuse existing Interfaces, DTOs, Services, Components, and Utils instead of creating duplicate implementations.
 - **Clean Code:** Remove dead code, unused variables, and unnecessary imports.
-- **Readability:** Keep code easy to read by separating logical blocks and avoiding overly complex conditions or multiple operations on the same line.
 - **Comments:** Do not comment obvious code. Prefer descriptive names. In large Templates, use comments only to separate important structural sections such as `<!-- Header -->` or `<!-- Filters -->`.
 - **Consistency:** Files of the same type must follow the same structure, spacing, typing, and naming conventions.
 
