@@ -23,11 +23,12 @@ The platform centralizes restaurant search, comparison, and reservation in one p
 
 
 ## 3. Class diagram
+<img width="442" height="724" alt="DiagramaClasesTienda drawio (1)" src="https://github.com/user-attachments/assets/e04e9d3f-6b09-4162-8e80-c36bce13c6f1" />
 
-<img width="442" height="704" alt="DiagramaClasesTienda" src="https://github.com/user-attachments/assets/8c861ba5-6a41-4ccf-9056-0a249e4b770d" />
+
 
 
 ## 4. Architecture diagram
-<img width="1127" height="1582" alt="Diagrama_Arquitectura" src="https://github.com/user-attachments/assets/64aa46aa-36bb-4669-b7f8-543d0f0af95c" />
+<img width="1177" height="1672" alt="DiagramaArqPrimeraEntrega drawio" src="https://github.com/user-attachments/assets/528a4814-b81d-4aa6-93ed-df836254445c" />
 
 
