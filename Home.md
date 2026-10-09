@@ -1,16 +1,16 @@
-## Descripción
-Reservia es una plataforma web para buscar y reservar restaurantes.
+## Description
+Reservia is a web platform for searching and booking restaurants.
 
-El sistema cuenta con dos tipos de usuario. Los clientes pueden consultar los restaurantes disponibles, filtrarlos por categoría o tipo de comida y visualizarlos en un mapa interactivo que se actualiza según el filtro seleccionado, además de realizar reservas y dejar reseñas sobre su experiencia.
+The system has two types of users. Customers can browse available restaurants, filter them by category or cuisine type, and view them on an interactive map that updates based on the selected filters. They can also make reservations and leave reviews about their experiences.
 
-El administrador, por su parte, gestiona únicamente su propio restaurante: desde su panel puede modificar la información del establecimiento, administrar las reservas recibidas y consultar estadísticas como la cantidad de reservas, los horarios más solicitados y la calificación promedio.
+Administrators, on the other hand, manage only their own restaurants. Through their dashboard, they can update restaurant information, manage incoming reservations, and view statistics such as the number of reservations, the most popular booking times, and the average rating.
 
-## Integrantes del Equipo
+## Team Members
 * David García Zapata
 * Isabel Acevedo
 * Juan Manuel Gallo López
 
-## Enlaces de la Wiki
+## Wiki links
 * [Deriverable](https://github.com/jmgallol/Reservia/wiki/Deliverable)
 * [Deriverable 2](https://github.com/jmgallol/Reservia/wiki/Deliverable-2)
 * [Programming style guide(Frontend)](https://github.com/jmgallol/Reservia/wiki/Programming-style-guide-(Frontend))
